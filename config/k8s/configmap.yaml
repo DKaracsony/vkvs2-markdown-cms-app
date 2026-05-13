@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: exam-app-config
+  namespace: exam-david-karacsony
+data:
+  APP_TITLE: "Markdown CMS"
+  CONTENT_DIR: "/app/content"
